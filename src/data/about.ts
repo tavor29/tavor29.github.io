@@ -4,7 +4,43 @@
 // steering committee lives in case study 01, so none of them repeat here.
 import type { IconName } from '../lib/icons';
 
-// Professional operating profile: three columns of three.
+// Experience, newest first, from the résumé (2026-11-21). One plain line per
+// role; the case studies hold the detail. Recruiters look for this first.
+export const experience: { role: string; org: string; years: string; text: string; mark: IconName; href?: string }[] = [
+	{
+		role: 'Business Operations Manager',
+		org: 'Keshet Media Group',
+		years: '2026',
+		text: 'Helped set up the AI steering committee with the CIO, and built the approved route for the AI tools and apps employees were already using.',
+		mark: 'half',
+		href: 'case-studies/keshet/',
+	},
+	{
+		role: 'Program Manager',
+		org: 'Applied Materials',
+		years: '2023–2026',
+		text: 'Owned an IT and R&D portfolio of 10+ projects a year supporting 4,000+ employees, from long-lead procurement to budget cycles with Finance.',
+		mark: 'quarter',
+		href: 'case-studies/applied-materials/',
+	},
+	{
+		role: 'Operations Manager',
+		org: 'IBM',
+		years: '2021–2023',
+		text: 'Led infrastructure upgrades, cross-system migrations and disaster recovery, and owned UAT and hypercare so end users saw no disruption.',
+		mark: 'circle',
+		href: 'case-studies/ibm/',
+	},
+	{
+		role: 'NOC Engineer',
+		org: 'Buildots',
+		years: '2020',
+		text: 'Monitored a production AI pipeline across customer projects, escalated issues to R&D and set the outsourced QA team’s daily priorities.',
+		mark: 'leaf',
+	},
+];
+
+// Operating profile: three columns of three. Plain words (2026-11-21), same claims.
 export const profile: { heading: string; mark: IconName; items: { lead: string; text: string }[] }[] = [
 	{
 		heading: 'Leadership style',
@@ -12,51 +48,51 @@ export const profile: { heading: string; mark: IconName; items: { lead: string; 
 		items: [
 			{
 				lead: 'Cross-functional translation',
-				text: 'Translating technical delivery constraints into clear business metrics for Finance and executive leadership.',
+				text: 'I turn technical constraints into what Finance and leadership decide on: cost, schedule and risk.',
 			},
 			{
-				lead: 'Data-backed autonomy',
-				text: 'Empowering matrixed engineering teams through live KPI telemetry rather than micromanagement.',
+				lead: 'Dashboards, not micromanagement',
+				text: 'Teams get clear goals and a live dashboard everyone can see, so status comes from data, not check-ins.',
 			},
 			{
-				lead: 'Hands-on cutover ownership',
-				text: 'Driving UAT, cutover logistics, and hypercare to guarantee zero operational downtime.',
+				lead: 'Hands-on cutovers',
+				text: 'I run UAT, cutover and hypercare myself; the IBM migrations finished with zero downtime for end users.',
 			},
 		],
 	},
 	{
-		heading: 'Delivery methodologies',
+		heading: 'How I deliver',
 		mark: 'quarter',
 		items: [
 			{
-				lead: 'Adaptive frameworks',
-				text: 'Scrum for rapid AI and software iterations; structured PMO governance for long-lead hardware procurement.',
+				lead: 'The method fits the work',
+				text: 'Scrum for AI and software that changes week to week; a stage-gated plan for hardware with 12–18-month lead times.',
 			},
 			{
-				lead: 'Executive steering',
-				text: 'Defining budget ownership, formal approval gates, and escalation pathways at the C-suite level.',
+				lead: 'Decisions agreed up front',
+				text: 'Budget owners, approval gates and escalation paths settled with leadership before the work starts.',
 			},
 			{
-				lead: 'Continuity & risk control',
-				text: 'Proactive supply chain tracking, disaster recovery, and structured change control.',
+				lead: 'Risk control',
+				text: 'Supply-chain tracking, disaster-recovery plans, and change control backed by a budget reserve.',
 			},
 		],
 	},
 	{
-		heading: 'Domain specialization',
+		heading: 'Domains I know',
 		mark: 'circle',
 		items: [
 			{
 				lead: 'High-tech & enterprise systems',
-				text: 'Semiconductor R&D infrastructure, media operations, and enterprise software rollouts.',
+				text: 'Semiconductor R&D infrastructure, media operations and enterprise software rollouts.',
 			},
 			{
-				lead: 'AI & SaaS optimization',
-				text: 'Frameworks for safe LLM deployment, license efficiency, and security boundary compliance.',
+				lead: 'AI & SaaS governance',
+				text: 'Rolling out AI tools safely: an approved route, security boundaries, and licences matched to real use.',
 			},
 			{
 				lead: 'Infrastructure modernization',
-				text: 'Data center upgrades, network architecture alignment, and multi-year CapEx/OpEx planning.',
+				text: 'Data center and network upgrades, with multi-year CapEx and OpEx planning.',
 			},
 		],
 	},

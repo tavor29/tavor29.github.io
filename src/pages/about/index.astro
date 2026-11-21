@@ -1,5 +1,5 @@
 ---
-// How I work: the operating profile, tools, and education. Deliberately no
+// How I work: experience, the operating profile, tools, and education. Deliberately no
 // executive summary or pillars (those are on the homepage) and no steering
 // committee (case study 01), so nothing here repeats. Copy: src/data/about.ts.
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -9,26 +9,54 @@ import Rule from '../../components/ui/Rule.astro';
 import ArrowLink from '../../components/ui/ArrowLink.astro';
 import Icon from '../../components/Icon.astro';
 import { person } from '../../data/home';
-import { profile, tools, education, trainingNote, languages, testimonials } from '../../data/about';
+import { experience, profile, tools, education, trainingNote, languages, testimonials } from '../../data/about';
 import { withBase } from '../../lib/base';
 
 const attributed = testimonials.filter((t) => t.name.trim() && t.title.trim());
 ---
 
-<BaseLayout title="How I work" description="Leadership style, delivery methodologies, domain specialization, tools and education.">
+<BaseLayout title="How I work" description="Experience, leadership style, how I deliver, the domains and tools I know, and education.">
 	<div data-ui class="flex flex-col gap-section">
 		<header class="flex flex-col gap-stack">
 			<div data-shape-in><Icon name="quarter" size="xl" tone="mark" /></div>
 			<h1 class="font-display text-3xl leading-display tracking-display">How I work</h1>
-			<p class="max-w-2xl text-lg text-ink-muted">The way I lead, the methods I rely on, and the domains I know best.</p>
+			<p class="max-w-2xl text-lg text-ink-muted">Where I’ve worked, how I lead and deliver, and the tools I use.</p>
 			<div class="flex flex-wrap gap-x-stack gap-y-gutter">
 				<ArrowLink href={withBase(person.resume)} track="resume">Download résumé</ArrowLink>
 				<ArrowLink href="#contact">Get in touch</ArrowLink>
 			</div>
 		</header>
 
+		<section aria-labelledby="experience-heading" class="flex flex-col gap-title">
+			<div id="experience-heading"><SectionHead index="01" title="Experience" mark="quarter" /></div>
+			<ul>
+				{
+					experience.map((e) => (
+						<li data-reveal class="relative flex flex-col gap-tight py-stack">
+							<Rule />
+							<div class="flex flex-col gap-tight md:flex-row md:items-center md:justify-between md:gap-stack">
+								<h3 class="flex items-center gap-gutter font-display text-xl tracking-display">
+									<Icon name={e.mark} size="lg" tone="mark" />
+									<span>
+										{e.role} <span class="text-ink-muted">· {e.org}</span>
+									</span>
+								</h3>
+								<Label class="shrink-0 text-ink-muted">{e.years}</Label>
+							</div>
+							<p class="m-0 max-w-3xl text-base text-ink-muted">{e.text}</p>
+							{e.href && (
+								<div>
+									<ArrowLink href={withBase(e.href)}>Read the case study</ArrowLink>
+								</div>
+							)}
+						</li>
+					))
+				}
+			</ul>
+		</section>
+
 		<section aria-labelledby="profile-heading" class="flex flex-col gap-title">
-			<div id="profile-heading"><SectionHead index="01" title="Operating profile" mark="half" /></div>
+			<div id="profile-heading"><SectionHead index="02" title="Operating profile" mark="half" /></div>
 			{/* Three columns divided by hairlines, each item ruled: a grid without boxes. */}
 			<div class="grid gap-stack md:grid-cols-3 md:gap-0">
 				{
@@ -54,7 +82,7 @@ const attributed = testimonials.filter((t) => t.name.trim() && t.title.trim());
 		</section>
 
 		<section aria-labelledby="tools-heading" class="flex flex-col gap-title">
-			<div id="tools-heading"><SectionHead index="02" title="Tools & stack" mark="circle" /></div>
+			<div id="tools-heading"><SectionHead index="03" title="Tools & stack" mark="circle" /></div>
 			<ul>
 				{
 					tools.map((g) => (
@@ -82,7 +110,7 @@ const attributed = testimonials.filter((t) => t.name.trim() && t.title.trim());
 		</section>
 
 		<section aria-labelledby="education-heading" class="flex flex-col gap-title">
-			<div id="education-heading"><SectionHead index="03" title="Education & certifications" mark="leaf" /></div>
+			<div id="education-heading"><SectionHead index="04" title="Education & certifications" mark="leaf" /></div>
 			<ul>
 				{
 					education.map((e) => (
@@ -107,7 +135,7 @@ const attributed = testimonials.filter((t) => t.name.trim() && t.title.trim());
 			attributed.length > 0 && (
 				<section aria-labelledby="testimonials-heading" class="flex flex-col gap-title">
 					<div id="testimonials-heading">
-						<SectionHead index="04" title="What people say" mark="quarter" />
+						<SectionHead index="05" title="What people say" mark="quarter" />
 					</div>
 					<ul class="grid gap-stack md:grid-cols-3 md:gap-gutter">
 						{attributed.map((t) => (
