@@ -14,7 +14,7 @@ export const person = {
 	heroLead: 'Complex initiatives,',
 	heroEmphasis: 'delivered end to end',
 	heroSub:
-		'Program and project manager with 6+ years delivering technology programs at Applied Materials, IBM and Keshet Media Group. I own initiatives from first plan to launch: scope, schedule, budget, people and risk, across R&D, IT, Security and Finance.',
+		'Program and project manager with 5+ years delivering technology programs at Applied Materials, IBM and Keshet Media Group. I own initiatives from first plan to launch: scope, schedule, budget, people and risk, across R&D, IT, Security and Finance.',
 	// Executive summary, split across About's two columns.
 	positioning:
 		'I work at the intersection of software, AI adoption, product delivery, and cross-functional operations.',
