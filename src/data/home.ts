@@ -95,7 +95,7 @@ export const offers: Offer[] = [
 		forWho: 'Teams that need a senior project or program manager, but not a full-time hire.',
 		gets: ['Roadmap, plan and risk register', 'One cadence across R&D, IT, Security and Finance', 'A live dashboard for leadership'],
 		length: 'A few days a week, month to month',
-		proof: 'Ran an IT and R&D portfolio of 10+ projects a year for 4,000+ employees (Applied Materials).',
+		proof: 'Ran an IT and R&D portfolio of 15+ projects a year for 4,000+ employees (Applied Materials).',
 	},
 	{
 		title: 'AI governance setup',

@@ -19,7 +19,7 @@ export const experience: { role: string; org: string; years: string; text: strin
 		role: 'Program Manager',
 		org: 'Applied Materials',
 		years: '2023–2026',
-		text: 'Owned an IT and R&D portfolio of 10+ projects a year supporting 4,000+ employees, from long-lead procurement to budget cycles with Finance.',
+		text: 'Owned an IT and R&D portfolio of 15+ projects a year supporting 4,000+ employees, from long-lead procurement to budget cycles with Finance.',
 		mark: 'quarter',
 		href: 'case-studies/applied-materials/',
 	},
