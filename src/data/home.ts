@@ -8,13 +8,13 @@ export const person = {
 	// Job-first since 2026-12-09 (Tavor's call): he's looking for a full-time
 	// PM role, and the freelance offers come second. No "freelance" in the hero,
 	// so it doesn't put recruiters off.
-	role: 'Program & Project Manager',
+	role: 'Business Operations & Program Manager',
 	focus: 'Project rescue · Fractional PM · AI governance · IT & infrastructure programs',
 	// Headline: Tavor's pick, 2026-11-21 (broad: any initiative, end to end).
 	heroLead: 'Complex initiatives,',
 	heroEmphasis: 'delivered end to end',
 	heroSub:
-		'Program and project manager with 5+ years delivering technology programs at Applied Materials, IBM and Keshet Media Group. I own initiatives from first plan to launch: scope, schedule, budget, people and risk, across R&D, IT, Security and Finance.',
+		'Business operations and program manager with 5+ years delivering technology programs at Applied Materials, IBM and Keshet Media Group. I own initiatives from first plan to launch: scope, schedule, budget, people and risk, across R&D, IT, Security and Finance.',
 	// Executive summary, split across About's two columns.
 	positioning:
 		'I work at the intersection of software, AI adoption, product delivery, and cross-functional operations.',
@@ -23,9 +23,9 @@ export const person = {
 	location: 'Tel Aviv, Israel',
 	phone: '+972 50-492-2040',
 	phoneHref: 'tel:+972504922040',
-	email: 'tzavor29@gmail.com',
+	email: 'tavorbenshahar@gmail.com',
 	availability:
-		'Looking for a full-time program or project manager role. I also take on focused projects. Tell me about the role or the project.',
+		'Looking for a full-time business operations or program management role. I also take on focused projects. Tell me about the role or the project.',
 	/** Google Calendar booking page for a 20-minute intro call (Tavor, 2026-11-21). Empty = the button opens an email instead. */
 	bookingUrl: 'https://calendar.app.google/7pWQKCqEaaHwPvpG9',
 	resume: 'Tavor_Ben_Shahar_Resume.pdf',
@@ -40,7 +40,7 @@ export const quote =
 // prefix/suffix are shown as-is. Source: ../portfolio-copy-merged.md and the
 // content package.
 export const stats: { value: number; prefix?: string; suffix?: string; label: string; where: string; mark: IconName }[] = [
-	{ value: 40, suffix: '+', label: 'AI workflows moved under IT/R&D security compliance', where: 'Keshet Media Group', mark: 'half' },
+	{ value: 40, suffix: '+', label: 'Employees’ unmonitored AI apps brought under IT/R&D security compliance', where: 'Keshet Media Group', mark: 'half' },
 	{ value: 7, label: 'Redundant tools cut through unified AI tool licensing', where: 'Keshet Media Group', mark: 'half' },
 	{ value: 900, label: 'Project boards archived or consolidated in a platform cleanup', where: 'Keshet Media Group', mark: 'half' },
 	{ value: 30, prefix: '−', suffix: '%', label: 'Compute cost after moving servers to a colocation site', where: 'Applied Materials', mark: 'quarter' },
@@ -72,7 +72,7 @@ export type Offer = {
 
 export const offers: Offer[] = [
 	{
-		title: 'Full-time program or project manager',
+		title: 'Full-time operations or program manager',
 		mark: 'half',
 		featured: true,
 		forWho: 'For a company hiring someone to own its technology initiatives from first plan to launch.',
@@ -103,7 +103,7 @@ export const offers: Offer[] = [
 		forWho: 'Companies where people adopt AI tools faster than IT and Security can approve them.',
 		gets: ['A map of the AI tools and workflows in use', 'A simple approved route and policy', 'A licence and cost review'],
 		length: 'Usually 4–6 weeks',
-		proof: 'Moved 40+ unapproved AI workflows into approved, secure tools (Keshet Media Group).',
+		proof: 'Found 40+ employees building unmonitored AI apps and brought their work into approved, secure tools (Keshet Media Group).',
 	},
 	{
 		title: 'IT & infrastructure programs',
@@ -150,7 +150,7 @@ export const beliefs: { title: string; text: string; mark: IconName }[] = [
 ];
 
 export const contact: { label: string; href: string; mark: IconName; external: boolean }[] = [
-	{ label: 'Email', href: 'mailto:tzavor29@gmail.com', mark: 'half', external: false },
+	{ label: 'Email', href: 'mailto:tavorbenshahar@gmail.com', mark: 'half', external: false },
 	{ label: 'LinkedIn', href: 'https://www.linkedin.com/in/tavor-bs/', mark: 'quarter', external: true },
 	{ label: 'GitHub', href: 'https://github.com/tavor29', mark: 'circle', external: true },
 	{ label: 'Résumé', href: 'Tavor_Ben_Shahar_Resume.pdf', mark: 'leaf', external: false },

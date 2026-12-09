@@ -11,7 +11,7 @@ export const experience: { role: string; org: string; years: string; text: strin
 		role: 'Business Operations Manager',
 		org: 'Keshet Media Group',
 		years: '2026',
-		text: 'Helped set up the AI steering committee with the CIO, and built the approved route for the AI tools and apps employees were already using.',
+		text: 'Helped set up the AI steering committee with the CIO, built a governed intake for 80+ AI use cases, and managed about 750 licences against cost.',
 		mark: 'half',
 		href: 'case-studies/keshet/',
 	},
@@ -127,16 +127,19 @@ export const tools: { title: string; mark: IconName; items: string[] }[] = [
 // (they used to repeat as a separate "Awards" list).
 export const education: { title: string; detail: string; mark: IconName }[] = [
 	{
-		title: 'B.A., Business Administration & Information Systems, Cum Laude',
+		title: 'B.A., Information Systems & Business Administration, Cum Laude',
 		detail: 'Ruppin Academic Center · 2020–2023',
 		mark: 'leaf',
 	},
 	{ title: 'AI Implementation in Organizations (160 hours)', detail: 'HackerU · 2026', mark: 'circle' },
 	{ title: 'AI Performance Engineering (100 hours)', detail: 'Nebius Academy · 2026', mark: 'circle' },
+	{ title: 'IT Solution Provider', detail: 'Schneider Electric · 2025', mark: 'quarter' },
+	{ title: 'Data Center Certified Associate (DCCA)', detail: 'Schneider Electric · 2025', mark: 'quarter' },
+	{ title: 'Communications Technician & C4I Platoon Sergeant', detail: 'Military service, Nahal Brigade · 2015–2018', mark: 'half' },
 ];
 
 export const trainingNote = '260 hours of specialized AI training in 2026';
-export const languages = 'Native English · Native Hebrew';
+export const languages = 'Native English (Canadian citizen) · Native Hebrew';
 
 // Testimonials only render once they have a real person's name and title, and
 // that person has agreed to the wording. Until then this section stays hidden.

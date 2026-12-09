@@ -48,24 +48,25 @@ export const caseStudies: CaseStudy[] = [
 		cover: keshetCover,
 		coverAlt: 'A single light glowing in a dark room',
 		summary:
-			'Moved 40+ unapproved employee AI workflows into secure, compliant tools. The CIO and I chose the tools; I owned the route to them and the governance around it.',
+			'Found 40+ employees building unmonitored AI apps and brought their work into secure, compliant tools. The CIO and I chose the tools; I owned the route to them and the governance around it.',
 		badges: ['AI Governance', 'Security Boundaries', 'SaaS License Optimization'],
 		context: 'Rapid adoption of generative AI across business units created workflows that sat outside R&D oversight.',
 		challenge:
-			'40+ employees were building AI workflows with no standard security protocols, budget lines, or data-protection rules.',
+			'40+ employees were building AI apps outside R&D and Finance oversight, with no standard security protocols, budget lines, or data-protection rules.',
 		ownership: {
 			mine: 'Choosing the approved AI tools, together with the CIO. Then the route for tools already in use without approval: a new approved solution for each one, and the governance around it, from the approval workflow and budget ownership to the security boundaries and the rollout.',
-			scope: '60 people in the rollout, 40+ workflows',
+			scope: '60 people in the rollout; 80+ AI use cases through the intake'
 		},
 		actions: [
 			'Helped establish an executive AI steering committee with the CIO and senior leadership.',
-			'Designed the approval workflow defining budget ownership and security boundaries.',
+			'Designed the approval workflow defining budget ownership and security boundaries, with a cost and approval gate before each initiative was funded.',
+			'Built a governed intake for 80+ AI use cases.',
 			'Built a phased rollout to move unmonitored workflows into official, compliant tools without hurting productivity.',
 			'Reviewed ~750 license seats against actual usage ahead of renewal.',
 			'Ran a platform cleanup that archived or consolidated 900 project boards, and removed tens of excess admin-level permissions across document sites.',
 		],
 		results: [
-			{ lead: '100% transition:', text: 'All 40+ workflows brought under IT/R&D security compliance.' },
+			{ lead: '100% transition:', text: 'The AI apps of all 40+ employees brought under IT/R&D security compliance.' },
 			{ lead: 'Zero security incidents', text: 'in the first four weeks under the new data-privacy boundaries.' },
 			{ lead: 'Approved tools took over:', text: 'use of the approved AI tools rose after the rollout.' },
 			{ lead: '7 redundant tools cut', text: 'through unified AI tool licensing.' },
