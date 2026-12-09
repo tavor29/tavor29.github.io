@@ -25,7 +25,7 @@ export const person = {
 	phoneHref: 'tel:+972504922040',
 	email: 'tavorbenshahar@gmail.com',
 	availability:
-		'Looking for a full-time business operations or program management role. I also take on focused projects. Tell me about the role or the project.',
+		'Looking for a full-time role where I can own technology initiatives end to end. I also take on focused projects. Tell me about the role or the project.',
 	/** Google Calendar booking page for a 20-minute intro call (Tavor, 2026-11-21). Empty = the button opens an email instead. */
 	bookingUrl: 'https://calendar.app.google/7pWQKCqEaaHwPvpG9',
 	resume: 'Tavor_Ben_Shahar_Resume.pdf',
@@ -72,10 +72,10 @@ export type Offer = {
 
 export const offers: Offer[] = [
 	{
-		title: 'Full-time operations or program manager',
+		title: 'A full-time role on your team',
 		mark: 'half',
 		featured: true,
-		forWho: 'For a company hiring someone to own its technology initiatives from first plan to launch.',
+		forWho: 'For a company hiring someone to own technology initiatives from first plan to launch, whether the title says operations, program, project, delivery or AI governance.',
 		gets: ['Scope, schedule, budget, people and risk, owned end to end', 'One cadence across R&D, IT, Security and Finance', 'Status that leadership can plan with'],
 		length: 'Full-time, permanent',
 		proof: '5+ years delivering technology programs at Applied Materials, IBM and Keshet Media Group.',
