@@ -5,9 +5,9 @@ import type { IconName } from '../lib/icons';
 
 export const person = {
 	name: 'Tavor Ben-Shahar',
-	// Service-first since 2026-11-21 (Tavor's call): clients first, recruiters
-	// welcome, the résumé stays in the nav. No "freelance" in the hero, so it
-	// doesn't put recruiters off.
+	// Job-first since 2026-12-09 (Tavor's call): he's looking for a full-time
+	// PM role, and the freelance offers come second. No "freelance" in the hero,
+	// so it doesn't put recruiters off.
 	role: 'Program & Project Manager',
 	focus: 'Project rescue · Fractional PM · AI governance · IT & infrastructure programs',
 	// Headline: Tavor's pick, 2026-11-21 (broad: any initiative, end to end).
@@ -25,7 +25,7 @@ export const person = {
 	phoneHref: 'tel:+972504922040',
 	email: 'tzavor29@gmail.com',
 	availability:
-		'Available for freelance projects, part-time or end to end, and open to the right full-time role. Tell me about the project that’s stuck.',
+		'Looking for a full-time program or project manager role. I also take on focused projects. Tell me about the role or the project.',
 	/** Google Calendar booking page for a 20-minute intro call (Tavor, 2026-11-21). Empty = the button opens an email instead. */
 	bookingUrl: 'https://calendar.app.google/7pWQKCqEaaHwPvpG9',
 	resume: 'Tavor_Ben_Shahar_Resume.pdf',
@@ -50,9 +50,10 @@ export const stats: { value: number; prefix?: string; suffix?: string; label: st
 
 // "What I actually do": five short bullets, program management and business
 // operations. One line each, plain words.
-// "How I can help": the five freelance offers (Tavor's picks, 2026-11-21;
+// "How I can help": first the full-time role he's looking for (featured,
+// Tavor 2026-12-09), then the five freelance offers (Tavor's picks, 2026-11-21;
 // explainer videos added the same day as a side offer).
-// Each says who it's for, what the client gets, a typical length and one
+// Each says who it's for, what they get, a typical length and one
 // proof point from a real role (only numbers he has confirmed).
 export type Offer = {
 	title: string;
@@ -63,9 +64,23 @@ export type Offer = {
 	proof: string;
 	/** Optional link to see the work, shown next to "Talk about this". */
 	demo?: { label: string; href: string };
+	/** The full-time role: a wide, stronger-bordered card with a résumé link and its own call-to-action. */
+	featured?: boolean;
+	/** Overrides "Talk about this". */
+	cta?: string;
 };
 
 export const offers: Offer[] = [
+	{
+		title: 'Full-time program or project manager',
+		mark: 'half',
+		featured: true,
+		forWho: 'For a company hiring someone to own its technology initiatives from first plan to launch.',
+		gets: ['Scope, schedule, budget, people and risk, owned end to end', 'One cadence across R&D, IT, Security and Finance', 'Status that leadership can plan with'],
+		length: 'Full-time, permanent',
+		proof: '5+ years delivering technology programs at Applied Materials, IBM and Keshet Media Group.',
+		cta: 'Book an intro call',
+	},
 	{
 		title: 'Project rescue',
 		mark: 'quarter',

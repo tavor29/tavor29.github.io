@@ -1,6 +1,7 @@
 ---
-// "How I can help": the freelance offers as cards (data/home.ts, offers).
-// With an odd number of offers, the last card spans both columns on laptops.
+// "How I can help": the full-time role first (featured, full width, with the
+// résumé), then the freelance offers as cards (data/home.ts, offers).
+// With an odd number of the other offers, the last card spans both columns on laptops.
 // Each card: mark, title, who it's for, what you get, typical length, a proof
 // point from a real role, and a link to book a call about it.
 import Container from '../ui/Container.astro';
@@ -8,16 +9,19 @@ import SectionHead from '../ui/SectionHead.astro';
 import Label from '../ui/Label.astro';
 import ArrowLink from '../ui/ArrowLink.astro';
 import Icon from '../Icon.astro';
-import { offers, booking } from '../../data/home';
+import { offers, booking, person } from '../../data/home';
+import { withBase } from '../../lib/base';
+
+const others = offers.filter((o) => !o.featured).length;
 ---
 
 <section id="services" class="pt-section">
 	<Container class="flex flex-col gap-title">
 		<SectionHead
 			index="02"
-			eyebrow="Services"
+			eyebrow="Work with me"
 			title="How I can help"
-			intro="For technology projects that are late, over budget or unclear, and for technology people need to understand. Five ways to work together."
+			intro="First, I’m looking for a full-time role as a program or project manager. I also take on focused projects for technology work that’s late, over budget or unclear."
 			mark="circle"
 		/>
 		<ul class="grid gap-gutter md:grid-cols-2">
@@ -26,8 +30,9 @@ import { offers, booking } from '../../data/home';
 					<li
 						data-reveal
 						class:list={[
-							'group flex flex-col gap-gutter rounded-md border border-ink-rule p-gutter md:p-stack',
-							offers.length % 2 === 1 && i === offers.length - 1 && 'md:col-span-2',
+							'group flex flex-col gap-gutter rounded-md border p-gutter md:p-stack',
+							o.featured ? 'border-ink md:col-span-2' : 'border-ink-rule',
+							!o.featured && others % 2 === 1 && i === offers.length - 1 && 'md:col-span-2',
 						]}
 					>
 						<h3 class="flex items-center gap-tight font-display text-xl leading-title tracking-display">
@@ -53,13 +58,18 @@ import { offers, booking } from '../../data/home';
 						<div class="mt-auto flex flex-wrap items-center justify-between gap-gutter pt-tight">
 							<Label class="text-ink-muted">{o.length}</Label>
 							<div class="flex flex-wrap items-center gap-x-stack gap-y-tight">
+								{o.featured && (
+									<ArrowLink href={withBase(person.resume)} track="resume">
+										Download résumé
+									</ArrowLink>
+								)}
 								{o.demo && (
 									<ArrowLink href={o.demo.href} external>
 										{o.demo.label}
 									</ArrowLink>
 								)}
 								<ArrowLink href={booking.href} external={booking.external} track="book_call">
-									Talk about this
+									{o.cta ?? 'Talk about this'}
 								</ArrowLink>
 							</div>
 						</div>
